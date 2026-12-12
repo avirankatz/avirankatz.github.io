@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The night shift — Aviran Katz</title>
+    <meta
+      name="description"
+      content="A roof generates as much energy as the building uses. How much electricity does it still buy? Try two work schedules and a battery."
+    />
+    <link rel="canonical" href="https://avirankatz.com/night-shift.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://avirankatz.com/night-shift.html" />
+    <meta property="og:title" content="The night shift — Same roof, five times the grid imports" />
+    <meta
+      property="og:description"
+      content="Try a 24-hour solar experiment by Aviran Katz. Switch shifts, add a battery and follow the energy."
+    />
+    <meta property="og:image" content="https://avirankatz.com/art/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="night-shift.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a href="./"><img src="favicon.svg" alt="" />Aviran Katz</a>
+        <div>
+          <button id="copy">
+            <svg class="icon" viewBox="0 0 18 18" aria-hidden="true">
+              <path fill-rule="evenodd" d="M6 1h11v11h-3v-2h1V3H8v1H6zM1 6h11v11H1zm2 2v7h7V8z" /></svg
+            ><span id="copyLabel" aria-live="polite">Share</span>
+          </button>
+          <button id="language" lang="he">עברית</button>
+        </div>
+      </nav>
+      <div class="wrap"><textarea hidden readonly id="shareText" aria-label="Share text"></textarea></div>
+      <div class="wrap hero">
+        <h1 id="title">The night shift</h1>
+        <p id="question">
+          This roof generates 24 kWh a day. The building uses 24 kWh. How much electricity does it still buy?
+        </p>
+      </div>
+      <div class="harbor"></div>
+    </header>
+    <main class="wrap">
+      <noscript>Enable JavaScript to switch shifts and explore the battery model.</noscript>
+      <div class="columns">
+        <section>
+          <div class="choice" role="group" aria-label="Work schedule">
+            <button id="day" aria-pressed="true">
+              <svg class="icon" viewBox="0 0 22 22" aria-hidden="true">
+                <path
+                  d="M10 0h2v4h-2zm0 18h2v4h-2zM0 10h4v2H0zm18 0h4v2h-4zM3 3h3v3H3zm13 0h3v3h-3zM3 16h3v3H3zm13 0h3v3h-3zM8 6h6v2h2v6h-2v2H8v-2H6V8h2z"
+                /></svg
+              ><span id="dayLabel">Day shift</span>
+            </button>
+            <button id="night" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 22 22" aria-hidden="true">
+                <path
+                  d="M9 1h4v2h-2v6h2v2h2v2h6v3h-2v2h-2v2H7v-2H5v-2H3v-2H1V8h2V5h2V3h4zM17 2h2v2h2v2h-2v2h-2V6h-2V4h2z"
+                /></svg
+              ><span id="nightLabel">Night shift</span>
+            </button>
+          </div>
+          <div id="answer" aria-live="polite" aria-atomic="true">
+            <div class="total"><b id="imported">4</b><span id="fromGrid">kWh from the grid</span></div>
+            <p id="insight"></p>
+          </div>
+          <div class="row">
+            <label id="capacityLabel" for="capacity">Battery capacity</label
+            ><output id="size" for="capacity" dir="ltr">0 kWh</output>
+          </div>
+          <input id="capacity" type="range" min="0" max="20" value="0" step="1" />
+          <div class="range-ticks" aria-hidden="true">
+            <span>0</span><span>5</span><span>10</span><span>15</span><span>20</span>
+          </div>
+        </section>
+        <div class="chart">
+          <div class="chart-title" id="modelNote"></div>
+          <div class="legend">
+            <span class="key"><i style="--color: var(--sun)"></i><span id="directLabel"></span></span
+            ><span class="key"><i style="--color: var(--cell)"></i><span id="storedLabel"></span></span
+            ><span class="key"><i style="--color: var(--grid)"></i><span id="gridLabel"></span></span
+            ><span class="key"><i class="roof"></i><span id="roofLabel"></span></span>
+          </div>
+          <svg id="plot" viewBox="0 0 640 240" role="img" aria-label="Hourly use and production"></svg>
+          <p id="flow"></p>
+        </div>
+      </div>
+      <details>
+        <summary id="how"></summary>
+        <p id="method"></p>
+        <p id="caution"></p>
+        <div class="table-wrap" tabindex="0">
+          <table>
+            <thead id="head"></thead>
+            <tbody id="hours"></tbody>
+            <tfoot id="sums"></tfoot>
+          </table>
+        </div>
+      </details>
+      <footer>
+        <div>
+          <h2 id="call"></h2>
+          <p><span id="bio"></span> <a id="portfolio" href="./#work"></a></p>
+        </div>
+        <a id="contact" class="action" href="mailto:aviran.katz@gmail.com"></a>
+      </footer>
+    </main>
+    <script type="module" src="night-shift.js"></script>
+  </body>
+</html>
