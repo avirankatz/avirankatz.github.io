@@ -3,266 +3,137 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aviran Katz, software developer, technical lead, and co-founder of Sofi Cooperative. Leading software development since 2017; looking for engineering work in AI safety and other high-impact areas.">
-  <meta name="theme-color" content="#f6f4eb">
-  <title>Aviran Katz — Software engineering for important problems</title>
-  <link rel="icon" href="favicon.ico?v=1" sizes="16x16 32x32 48x48 64x64">
-  <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" sizes="any">
+  <title>Aviran Katz — Software engineer & tech lead</title>
+  <meta name="description" content="I’m Aviran Katz, a software engineer and co-founder of Sofi Cooperative. I build software for workers’ rights and clean energy, and I’m exploring AI safety.">
+  <meta name="theme-color" content="#80c7fc">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://avirankatz.github.io/">
+  <meta property="og:title" content="Aviran Katz — Software engineer & tech lead">
+  <meta property="og:description" content="I co-founded Sofi Cooperative to build tools for workers’ rights, clean energy, and mental health.">
+  <meta property="og:image" content="https://avirankatz.github.io/art/share.png">
+  <meta property="og:image:alt" content="Pixel art of Aviran coding beside a cat on a hillside overlooking the Mediterranean.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="favicon.svg?v=2" sizes="any" type="image/svg+xml">
+  <link rel="preload" href="fonts/katz-pixel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+    if (systemTheme.matches) document.documentElement.classList.add('night');
+  </script>
   <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
 </head>
 <body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 16 16"><path d="M4 2h10v10h-2V6h-2v2H8v2H6v2H4v2H2v-2h2v-2h2V8h2V6h2V4H4z"/></symbol>
+    <symbol id="mail" viewBox="0 0 20 16"><path fill-rule="evenodd" d="M0 1h20v14H0zM2 5v8h16V5h-2v2h-2v2h-2v2H8V9H6V7H4V5zm2-2v2h2v2h2v2h4V7h2V5h2V3z"/></symbol>
+    <symbol id="download" viewBox="0 0 18 18"><path d="M8 1h2v8h2V7h2V5h2v4h-2v2h-2v2h-2v2H8v-2H6v-2H4V9H2V5h2v2h2v2h2zM0 15h18v2H0z"/></symbol>
+  </svg>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="header wrap">
-    <a class="wordmark" href="#main">Aviran Katz</a>
-    <nav aria-label="Main navigation">
-      <a href="#help">How I can help</a>
-      <a href="#work">Selected work</a>
-      <a href="#contact">Get in touch</a>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">Software engineering for important problems.</h1>
-        <p class="intro">I’m Aviran Katz, a developer, technical lead, and co-founder of <a href="https://www.sofi.coop/about-us" target="_blank" rel="noopener noreferrer">Sofi Cooperative</a>.</p>
-        <p>I’m looking for software engineering projects in AI safety and other high-impact areas, primarily through Sofi Cooperative. Work with me directly or with a team I lead.</p>
-        <div class="hero-links">
-          <a class="button" href="#contact">Discuss a project</a>
-          <a class="text-link" href="#work">See selected work</a>
-        </div>
-      </div>
-      <figure class="portrait">
-        <div class="portrait-image">
-          <img src="aviran.avif" alt="Aviran Katz" width="420" height="470" fetchpriority="high">
-        </div>
-        <figcaption>Israel · Hebrew / English</figcaption>
-        <div class="music-slot" hidden>
-          <button class="music-player" type="button" aria-label="Play Morning Brew">
-            <span class="music-art" aria-hidden="true"><span></span></span>
-            <span class="music-title">Morning Brew</span>
-
-            <span class="music-icon" aria-hidden="true"></span>
+  <header class="cover" id="top">
+    <div class="bar wrap">
+      <a href="#top" class="home" aria-label="Aviran Katz, home"><img src="favicon.svg?v=2" width="44" height="44" alt=""></a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="controls" hidden>
+        <div class="music">
+          <button class="player" type="button" aria-label="Play Morning Brew" title="Play Morning Brew">
+            <svg class="play" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1h3v2h3v2h3v2h3v2h-3v2H7v2H4v2H1z"/></svg>
+            <svg class="pause" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1h4v14H1zm8 0h4v14H9z"/></svg>
+            <span>Morning Brew</span>
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
           </button>
+          <span role="status"></span>
         </div>
-        <span class="music-status" role="status"></span>
-      </figure>
-    </section>
-   <section id="work" class="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <h2 id="work-title">Selected work</h2>
-        <article class="experience">
-          <div class="experience-heading">
-            <h3>Avoda+</h3>
-            <p>Technical leadership · 2019–present</p>
-          </div>
-          <div class="experience-copy">
-            <p class="lead">Helping teenagers understand their work rights.</p>
-            <p>I direct development of a mobile app that helps teenagers learn their employment rights and interpret their paychecks. It has reached over 150,000 users with response times under two seconds, including during summer peaks when many teenagers start working.</p>
+        <button type="button" class="theme" aria-label="Switch to night" title="Switch to night">
+          <svg class="moon" viewBox="0 0 22 22" aria-hidden="true">
+            <path d="M9 1h4v2h-2v6h2v2h2v2h6v3h-2v2h-2v2H7v-2H5v-2H3v-2H1V8h2V5h2V3h4z"/>
+            <path d="M17 2h2v2h2v2h-2v2h-2V6h-2V4h2z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 22 22" aria-hidden="true"><path d="M10 0h2v4h-2zm0 18h2v4h-2zM0 10h4v2H0zm18 0h4v2h-4zM3 3h3v3H3zm13 0h3v3h-3zM3 16h3v3H3zm13 0h3v3h-3zM8 6h6v2h2v6h-2v2H8v-2H6V8h2z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="main" tabindex="-1" class="intro wrap">
+      <p class="greeting"><img src="art/wave.png" width="32" height="32" alt="">Hey, I’m</p>
+      <h1>Aviran Katz</h1>
+      <p class="bio">Software engineer and tech lead. I co-founded <a href="https://www.sofi.coop/en">Sofi Cooperative</a> to build tools for workers’ rights, clean energy, and mental health.</p>
+      <div class="actions">
+        <a class="button primary" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+        <a class="button secondary" href="Aviran-Katz.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Download CV</a>
+      </div>
+    </div>
+    <div class="scene">
+      <svg class="note" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2h5V1h5v10h-1v1h-3v-1H9V9h1V8h2V4H9v1H6v7H5v1H2v-1H1v-2h1V9h2z"/></svg>
+      <button type="button" class="cat" aria-label="Pet the cat" hidden><svg viewBox="0 0 13 11" aria-hidden="true"><path d="M1 0h4v1h1v1h1V1h1V0h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V1h1z"/></svg></button>
+    </div>
+  </header>
 
-          </div>
+  <main>
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <a class="link" href="https://www.sofi.coop/en/projects">More from Sofi <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <div class="projects">
+        <article>
+          <img src="art/avoda.png" alt="" width="192" height="116" loading="lazy">
+          <h3><a class="link" href="https://www.sofi.coop/en/projects/avoda-plus">Avoda+ <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>What should a first paycheck look like? I lead development of an app that helps teenagers track shifts, check their pay, and understand their rights at work. It’s reached over 150,000 people.</p>
         </article>
-        <article class="experience">
-          <div class="experience-heading">
-            <h3>Hot Sun</h3>
-            <p>Simulation planning &amp; technical leadership</p>
-          </div>
-          <div class="experience-copy">
-            <p class="lead">Helping site operators assess a transition to renewable energy.</p>
-            <p>Hot Sun helps site operators assess solar generation and battery storage against their electricity needs, financial goals, and backup-power requirements.</p>
-            <p>I worked with NZO to define what the simulation should model, then led development of the application.</p>
-          </div>
+        <article>
+          <img src="art/hot-sun.png" alt="" width="192" height="116" loading="lazy">
+          <h3>Hot Sun</h3>
+          <p>How much solar power and battery storage does a site need? I worked with NZO to design the simulation, then led development of a tool that compares costs, energy use, and backup power.</p>
         </article>
-        <article class="experience">
-          <div class="experience-heading">
-            <h3>Mental-health software</h3>
-            <p>Built by the Sofi team</p>
-          </div>
-          <div class="experience-copy">
-            <p class="lead">From product development to clinical evaluation.</p>
-            <p>The Sofi team built a mental-health app that went on to a clinical trial at an Israeli psychiatric hospital. We were responsible for the software development.</p>
-          </div>
+        <article>
+          <img src="art/health.png" alt="" width="192" height="116" loading="lazy">
+          <h3>Mental health</h3>
+          <p>Our team at Sofi built the software for a mental health app. The project went from product development to a clinical trial at a psychiatric hospital in Israel.</p>
         </article>
-        <article class="experience">
-          <div class="experience-heading">
-            <h3>Sofi Cooperative</h3>
-            <p>Co-founder &amp; tech lead · 2017–present</p>
-            <a class="text-link" href="https://www.sofi.coop" target="_blank" rel="noopener noreferrer">Explore Sofi’s work</a>
-          </div>
-          <div class="experience-copy">
-            <p class="lead">Work with me or a team I lead.</p>
-            <p>I co-founded a worker-owned software house that has worked on more than 300 projects across areas including clean energy, mental health, workers’ rights, civil rights, and Israeli-Palestinian peace initiatives.</p>
-            <p><strong>My role:</strong> architecture, team leadership, code review, and hands-on development. I also lead development of an AI-agent SaaS product for organizations, including retrieval and summarization workflows.</p>
-            <p class="tools">My tools include React, Next.js, Node.js, PostgreSQL, cloud infrastructure, RAG, and tool calling.</p>
-          </div>
-        </article>
-        <div class="earlier">
-          <p>Before Sofi: software development at ESS, deployed at Cyberbit (2016–2017), and QA engineering at Orbotech (2015–2016).</p>
-          <a class="text-link" href="Aviran-Katz.pdf" download>Full experience &amp; technical skills (PDF)</a>
-        </div>
       </div>
     </section>
-    <section id="help" class="about wrap" aria-labelledby="help-title">
-      <h2 id="help-title">Where I could help</h2>
-      <div class="about-copy">
-        <div class="service">
-          <h3>Software for research and operations</h3>
-          <p>I can build internal tools for collecting information and coordinating work. I’d like to work with research teams whose progress is held back by software.</p>
-        </div>
-        <div class="service">
-          <h3>Public-facing products</h3>
-          <p>Websites and applications that help people understand complex subjects and act on what they learn.</p>
-        </div>
-        <div class="service">
-          <h3>Technical leadership and delivery</h3>
-          <p>I can scope the work, choose an architecture, and lead development. I also write and review code.</p>
-        </div>
-      </div>
-    </section>
-    <section id="direction" class="direction" aria-labelledby="direction-title">
-      <div class="about wrap">
-        <h2 id="direction-title">What I’m exploring</h2>
-        <div class="about-copy">
-          <p class="lead">How can my software experience contribute to AI safety?</p>
-          <p>I’m an experienced software engineer and new to AI safety. I’m exploring where those skills could be useful to people working on research, governance, and community infrastructure.</p>
-          <div class="project-note">
-            <h3>A Hebrew-language AI safety resource</h3>
-            <p>I’m planning a Hebrew-language website about AI safety: explaining the risks and helping people find ways to get involved in research, governance, and other safety work.</p>
-            <p>I’m looking for collaborators and discussing the project’s audience and content. If you work on AI safety or are interested in supporting the project, I’d like to talk.</p>
-            <a class="text-link" href="mailto:aviran.katz@gmail.com?subject=Hebrew-language%20AI%20safety%20resource">Discuss the project</a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="contact" class="contact wrap" aria-labelledby="contact-title">
-      <h2 id="contact-title">Have an important project bottlenecked on software?</h2>
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <figure>
+        <div class="portrait"><img src="aviran.avif" width="434" height="426" loading="lazy" alt="Aviran Katz"></div>
+        <figcaption>Based in Israel · Hebrew & English</figcaption>
+      </figure>
       <div>
-        <p>Send me a short description of the problem, who it would help, and where you’re stuck.</p>
-        <p>I’m particularly interested in contracts through Sofi. You can work with me individually or bring in a Sofi team for a larger project. Email me to discuss scope and availability.</p>
-        <p>I’m based in Israel and work in Hebrew and English. I’m also open to discussing individual roles where there’s a strong fit.</p>
-        <a class="email" href="mailto:aviran.katz@gmail.com">aviran.katz@gmail.com</a>
+        <h2 id="about-title">About me</h2>
+        <p class="lead">I got into software because a tool I build once can help people I’ll never meet.</p>
+        <p>In 2017, I co-founded <a href="https://www.sofi.coop/en/about-us">Sofi Cooperative</a>, a software studio owned by the people who work there. Together we’ve taken on more than 300 projects, from clean energy to civil rights.</p>
+        <p id="help">I help teams figure out what to build, design the architecture, and lead development. I still write and review code. Lately I’ve been building AI agents that retrieve and summarize information for organizations.</p>
+        <a class="link" href="Aviran-Katz.pdf">View my full CV (PDF) <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </section>
+    <section class="direction wrap" id="direction" aria-labelledby="direction-title">
+      <div>
+        <h2 id="direction-title">Exploring AI safety</h2>
+        <p>I’m new to AI safety, and I’m looking for places where a decade of engineering experience can help. I’m especially interested in building tools for research and governance teams.</p>
+        <p>I’m also planning a Hebrew-language guide to AI safety. I want it to explain the risks and give readers concrete ways to get involved.</p>
+        <a class="link" href="mailto:aviran.katz@gmail.com?subject=Hebrew-language%20AI%20safety%20resource">Work on the guide with me <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <img src="art/observatory.png" alt="" width="192" height="116" loading="lazy">
+    </section>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Get in touch</h2>
+        <p>What are you working on, who would it help, and where are you stuck? You can work with me directly or bring in a team I lead at Sofi.</p>
+        <a class="button primary" href="mailto:aviran.katz@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>aviran.katz@gmail.com</a>
       </div>
     </section>
   </main>
   <footer class="wrap">
-    <span>Aviran Katz</span>
+    <a class="home" href="#top"><img src="favicon.svg?v=2" width="36" height="36" alt="">Back to top</a>
     <div>
-      <a href="https://github.com/avirankatz" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/in/aviran-katz-491163b3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="Aviran-Katz.pdf" download>CV (PDF)</a>
-      <a href="https://github.com/avirankatz/avirankatz.github.io" target="_blank" rel="noopener noreferrer">Site source</a>
+      <a href="https://github.com/avirankatz">GitHub</a>
+      <a href="https://www.linkedin.com/in/aviran-katz-491163b3/">LinkedIn</a>
+      <a href="https://github.com/avirankatz/avirankatz.github.io">Site source</a>
     </div>
   </footer>
-  <script>
-    {
-      const slot = document.querySelector('.music-slot');
-      const player = slot.querySelector('button');
-      const floating = player.cloneNode(true);
-      floating.classList.add('music-floating');
-      const visualizer = document.createElement('span');
-      visualizer.className = 'music-bars';
-      visualizer.setAttribute('aria-hidden', 'true');
-      visualizer.innerHTML = '<span></span>'.repeat(5);
-      floating.querySelector('.music-icon').append(visualizer);
-      const bars = [...visualizer.children];
-      floating.hidden = true;
-      document.body.append(floating);
-      slot.hidden = false;
-
-      const audio = new Audio('morning-brew.mp3');
-      audio.preload = 'none';
-      const status = document.querySelector('.music-status');
-      const buttons = [player, floating];
-      let activated = false;
-      let visible = true;
-      let context, analyser, frequencies;
-      let frame = 0;
-      const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-      const bands = [60, 150, 300, 600, 1000, 1800];
-
-      function draw() {
-        frame = 0;
-        if (!analyser || audio.paused || audio.ended || floating.hidden || document.hidden || reducedMotion.matches) return;
-        analyser.getByteFrequencyData(frequencies);
-        const binWidth = context.sampleRate / analyser.fftSize;
-        bars.forEach((bar, index) => {
-          const start = Math.max(1, Math.floor(bands[index] / binWidth));
-          const end = Math.min(frequencies.length, Math.ceil(bands[index + 1] / binWidth));
-          let energy = 0;
-          for (let bin = start; bin < end; bin++) energy += frequencies[bin];
-          const level = energy / Math.max(1, end - start) / 255;
-          bar.style.transform = `scaleY(${0.15 + level * 0.85})`;
-        });
-        frame = requestAnimationFrame(draw);
-      }
-
-      function update() {
-        const playing = !audio.paused && !audio.ended;
-        if (playing) activated = true;
-        for (const button of buttons) {
-          button.classList.toggle('is-playing', playing);
-          button.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} Morning Brew`);
-        }
-        floating.hidden = !activated || visible;
-        cancelAnimationFrame(frame);
-        draw();
-      }
-
-      document.addEventListener('visibilitychange', update);
-      reducedMotion.addEventListener('change', () => {
-        bars.forEach(bar => bar.style.removeProperty('transform'));
-        update();
-      });
-
-      async function toggle() {
-        if (!audio.paused) {
-          audio.pause();
-          return;
-        }
-        status.textContent = '';
-        if (audio.error) audio.load();
-        try {
-          if (!context && window.AudioContext) {
-            context = new AudioContext();
-            analyser = context.createAnalyser();
-            analyser.fftSize = 2048;
-            analyser.smoothingTimeConstant = 0.65;
-            frequencies = new Uint8Array(analyser.frequencyBinCount);
-            context.createMediaElementSource(audio).connect(analyser);
-            analyser.connect(context.destination);
-          }
-          if (context?.state === 'suspended') await context.resume();
-          await audio.play();
-        } catch (error) {
-          if (error.name !== 'AbortError') status.textContent = 'Audio couldn’t play. Please try again.';
-        }
-      }
-
-      buttons.forEach(button => button.addEventListener('click', toggle));
-      for (const event of ['playing', 'pause', 'ended']) {
-        audio.addEventListener(event, update);
-      }
-      audio.addEventListener('error', () => {
-        status.textContent = 'Audio couldn’t load. Please try again later.';
-        audio.pause();
-      });
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(([entry]) => {
-          visible = entry.isIntersecting;
-          update();
-        }).observe(slot);
-      }
-    }
-
-    if ('IntersectionObserver' in window) {
-      const heading = document.getElementById('direction-title');
-      const observer = new IntersectionObserver(entries => {
-        if (entries.some(entry => entry.isIntersecting)) {
-          heading.classList.add('arrived');
-          observer.disconnect();
-        }
-      }, { threshold: .5 });
-      observer.observe(heading);
-    }
-  </script>
 </body>
 </html>
