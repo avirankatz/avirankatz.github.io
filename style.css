@@ -126,7 +126,7 @@ nav, footer > div { gap: clamp(1.5rem, 2.8vw, 3rem); }
 
 .intro { margin-block: auto; padding-block-start: 2.5vw; }
 .greeting { font-size: var(--lead); font-weight: 650; letter-spacing: -.025em; gap: .65rem; }
-.greeting img { width: 1.4em; height: 1.4em; transform-origin: 80% 90%; }
+.greeting img { transform-origin: 70% 90%; }
 h1 {
   font-size: min(7.2vw, 7.5rem);
   line-height: 1.05;
