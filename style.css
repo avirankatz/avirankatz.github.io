@@ -270,9 +270,6 @@ body:has(.music.active) footer { padding-block-end: calc(5rem + env(safe-area-in
   .bar { gap: 4vw; font-size: .9375rem; }
   nav { gap: 4vw; }
   .bar .home img { width: 2.25rem; height: 2.25rem; }
-  .player { min-width: 2.75rem; padding: .75rem; justify-content: center; }
-  .player span { display: none; }
-  .away.active .bars { display: flex; }
   .controls { gap: .375rem; }
   .actions { gap: .75rem; }
   .button { font-size: .9375rem; padding: .65em .95em; gap: .55em; }
@@ -287,4 +284,22 @@ body:has(.music.active) footer { padding-block-end: calc(5rem + env(safe-area-in
   .button { padding-inline: .75em; }
   .actions { gap: .5rem; }
 
+}
+
+[dir="rtl"] .scene, [dir="rtl"] .link svg { transform: scaleX(-1); }
+:lang(he):is(.bio, .greeting) { letter-spacing: normal; }
+
+@media (max-width: 44rem) {
+  .bar, nav { gap: 2.5vw; }
+  .player { min-width: 2.75rem; padding: .75rem; justify-content: center; }
+  .player span { display: none; }
+  .away.active .bars { display: flex; }
+}
+@media (max-width: 25rem) {
+  .bar .home img { width: 1.75rem; height: 1.75rem; }
+  .bar { font-size: .8125rem; }
+  .bar, nav { gap: 1.8vw; }
+}
+@media (max-width: 22rem) {
+  .bar .home { display: none; }
 }

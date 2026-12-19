@@ -1,3 +1,4 @@
+const hebrew = document.documentElement.lang === 'he';
 const controls = document.querySelector('.controls');
 const theme = controls.querySelector('.theme');
 const sky = document.querySelector('meta[name="theme-color"]');
@@ -11,7 +12,7 @@ function setTheme(night) {
   requestAnimationFrame(() => {
     sky.content = getComputedStyle(document.documentElement).getPropertyValue('--sky').trim();
   });
-  theme.title = night ? 'Switch to day' : 'Switch to night';
+  theme.title = night ? (hebrew ? 'מעבר למצב יום' : 'Switch to day') : (hebrew ? 'מעבר למצב לילה' : 'Switch to night');
   theme.setAttribute('aria-label', theme.title);
 }
 
@@ -40,7 +41,7 @@ const status = slot.querySelector('[role="status"]');
 const bars = slot.querySelectorAll('i');
 const audio = new Audio();
 audio.preload = 'none';
-audio.src = 'morning-brew.mp3';
+audio.src = '/morning-brew.mp3';
 let context, analyser, frequencies, frame;
 
 function visualize() {
@@ -66,7 +67,7 @@ function syncPlayer() {
   const playing = !audio.paused && !audio.ended;
   if (playing) slot.classList.add('active');
   slot.classList.toggle('playing', playing);
-  player.title = playing ? 'Pause Morning Brew' : 'Play Morning Brew';
+  player.title = playing ? (hebrew ? 'השהיית Morning Brew' : 'Pause Morning Brew') : (hebrew ? 'נגינת Morning Brew' : 'Play Morning Brew');
   player.setAttribute('aria-label', player.title);
   visualize();
 }
@@ -90,13 +91,13 @@ player.addEventListener('click', async () => {
     if (context?.state === 'suspended') await context.resume();
     await audio.play();
   } catch (error) {
-    if (error.name !== 'AbortError') status.textContent = 'Audio couldn’t play. Try again.';
+    if (error.name !== 'AbortError') status.textContent = (hebrew ? 'הנגינה נכשלה. נסו שוב.' : 'Audio couldn’t play. Try again.');
   }
 });
 
 for (const event of ['playing', 'pause', 'ended']) audio.addEventListener(event, syncPlayer);
 audio.addEventListener('error', () => {
-  status.textContent = 'Audio couldn’t load. Try again later.';
+  status.textContent = (hebrew ? 'טעינת המוזיקה נכשלה. נסו שוב מאוחר יותר.' : 'Audio couldn’t load. Try again later.');
   audio.pause();
 });
 document.addEventListener('visibilitychange', visualize);
